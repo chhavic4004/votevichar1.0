@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* VoteVichar Design System - Government-Tech Theme
+   Indian government-friendly colors with tricolour accents
+   All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 220 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 15%;
+
+    /* Navy Blue - Primary government color */
+    --primary: 220 60% 25%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Light grey secondary */
+    --secondary: 210 15% 95%;
+    --secondary-foreground: 220 30% 20%;
+
+    --muted: 210 15% 92%;
+    --muted-foreground: 215 15% 45%;
+
+    --accent: 210 20% 90%;
+    --accent-foreground: 220 40% 20%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 88%;
+    --input: 210 20% 88%;
+    --ring: 220 60% 25%;
+
+    --radius: 0.5rem;
+
+    /* Indian Tricolour */
+    --saffron: 24 90% 55%;
+    --india-white: 0 0% 100%;
+    --india-green: 145 55% 35%;
+    --chakra-blue: 220 75% 45%;
+
+    /* Chart colors */
+    --chart-1: 220 60% 35%;
+    --chart-2: 145 55% 35%;
+    --chart-3: 24 90% 55%;
+    --chart-4: 200 50% 50%;
+    --chart-5: 280 50% 50%;
+
+    --sidebar-background: 220 25% 20%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 220 30% 15%;
+    --sidebar-accent: 220 30% 25%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 220 20% 30%;
+    --sidebar-ring: 220 60% 50%;
+  }
+
+  .dark {
+    --background: 220 25% 10%;
+    --foreground: 210 20% 95%;
+
+    --card: 220 25% 14%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 220 25% 14%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 210 50% 60%;
+    --primary-foreground: 220 25% 10%;
+
+    --secondary: 220 20% 20%;
+    --secondary-foreground: 210 20% 90%;
+
+    --muted: 220 20% 18%;
+    --muted-foreground: 215 15% 60%;
+
+    --accent: 220 20% 22%;
+    --accent-foreground: 210 20% 95%;
+
+    --destructive: 0 60% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 22%;
+    --input: 220 20% 22%;
+    --ring: 210 50% 60%;
+
+    --sidebar-background: 220 25% 8%;
+    --sidebar-foreground: 210 15% 90%;
+    --sidebar-primary: 210 50% 60%;
+    --sidebar-primary-foreground: 220 25% 10%;
+    --sidebar-accent: 220 20% 15%;
+    --sidebar-accent-foreground: 210 15% 90%;
+    --sidebar-border: 220 20% 18%;
+    --sidebar-ring: 210 50% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+}
+
+@layer components {
+  .tricolor-bar {
+    @apply h-1 w-full;
+    background: linear-gradient(to right, hsl(var(--saffron)) 33.33%, hsl(var(--india-white)) 33.33%, hsl(var(--india-white)) 66.66%, hsl(var(--india-green)) 66.66%);
+  }
+
+  .chakra-ring {
+    @apply rounded-full border-2 border-chakra-blue;
+  }
+}
